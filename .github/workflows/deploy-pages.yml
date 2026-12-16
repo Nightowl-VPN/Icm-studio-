@@ -26,6 +26,15 @@ jobs:
         with:
           enablement: true
 
+      - name: Verify static site files
+        run: |
+          test -f index.html
+          test -f styles.css
+          test -f script.js
+          test -f config.js
+          test -f assets/images/icm-logo.webp
+          test -f assets/images/nalaka-portrait.webp
+
       - name: Upload website files
         uses: actions/upload-pages-artifact@v3
         with:

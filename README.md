@@ -1,27 +1,39 @@
-# ICM Studio — Photography & Videography Website
+# ICM Studio — Photography, Videography & Creative Services
 
-Static website for ICM Studio, owned by J.M.A. Nalaka Palipana.
+Official static website for **ICM Studio**, owned by **J.M.A. Nalaka Palipana**.
 
-## Stack
+## Technology
 - HTML5
-- CSS3 (responsive Liquid Glass-inspired blue/black design)
+- CSS3 (Liquid Glass-inspired black / white / electric-blue theme)
 - Vanilla JavaScript
-- GitHub Pages via GitHub Actions
+- Responsive WebP photography assets
+- GitHub Pages deployment via GitHub Actions
 
-## Publish
-The workflow at `.github/workflows/deploy-pages.yml` deploys the repository root to GitHub Pages on every push to `main`.
+## Portfolio media
+The `assets/images/` directory contains ICM Studio's uploaded logo, owner portrait and original photography samples, optimized to WebP for faster loading.
 
-Repository: https://github.com/Nightowl-VPN/Icm-studio-
+## Configure your links
+Edit `config.js`:
+- `social.facebook`, `social.instagram`, `social.youtube`, `social.tiktok`
+- `googleDriveFolderUrl` for the public-view Google Drive project folder
+- `businessVideoUrl` for an MP4, YouTube or Vimeo introduction film
 
-Expected Pages URL:
+Only use public viewing links. Do not add passwords, private access tokens or API secrets.
+
+## Deploy with GitHub Pages
+The workflow `.github/workflows/deploy-pages.yml` deploys the repository root on every push to `main`.
+
+Expected website URL:
 https://nightowl-vpn.github.io/Icm-studio-/
 
-## Important media setup
-The current website includes temporary portfolio reference photos from Unsplash. The owner's original portrait, ICM logo, uploaded project images and studio introduction MP4 still need to be added to the repository under `assets/` and referenced by the page. No third-party stock photo is represented as the owner's work.
+Repository:
+https://github.com/Nightowl-VPN/Icm-studio-
 
 ## Contact
 WhatsApp: +94 77 812 3458  
-Location: Pubbogama, Kekirawa, Sri Lanka  
+Studio: ICM Studio, Pubbogama, Kekirawa, Sri Lanka  
 Google Maps: https://maps.app.goo.gl/CEsYNkzVxqFQ7fbeA
 
-The contact enquiry form opens WhatsApp and does not store personal data.
+ICM Courier Service offers island-wide delivery within 24 hours, as provided by the studio.
+
+The inquiry form opens WhatsApp. This static website does not collect or store submitted form data.
