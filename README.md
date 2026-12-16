@@ -16,5 +16,5 @@ Edit `config.js` and add the full public URLs for Facebook, Instagram, YouTube a
 ## Studio film
 The studio film panel is currently a contact link. To embed a hosted film later, add a public YouTube/Vimeo URL or a hosted MP4 player to the film section. Do not put private keys or credentials in this static repository.
 
-## Deploy
+## Studio introduction video\nThe compressed introduction video is supplied in the media pack at `assets/video/icm-studio-intro.mp4`. After uploading that file to the repository, set `businessVideoUrl: "assets/video/icm-studio-intro.mp4"` in `config.js`. The film button opens a native video player.\n\n## Deploy
 GitHub Pages deploys automatically when changes are pushed to `main` using `.github/workflows/deploy-pages.yml`.

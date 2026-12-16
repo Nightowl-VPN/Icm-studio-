@@ -2,5 +2,5 @@
 window.ICM_CONFIG = {
   whatsappNumber: "94778123458",
   social: { facebook: "", instagram: "", youtube: "", tiktok: "" },
-  googleDriveFolderUrl: ""
+  googleDriveFolderUrl: "",\n  businessVideoUrl: ""
 };
