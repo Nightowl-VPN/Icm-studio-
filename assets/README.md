@@ -1,1 +1,0 @@
-ICM Studio original media assets are stored in assets/images/. The WebP files are optimized versions of the logo, studio owner portrait and uploaded photography portfolio samples.

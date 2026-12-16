@@ -1,12 +1,6 @@
-/* ICM Studio public website configuration. Do not add passwords or private API keys here. */
+/* Public links only. Add your verified social pages and public Google Drive folder here. */
 window.ICM_CONFIG = {
   whatsappNumber: "94778123458",
-  social: {
-    facebook: "",
-    instagram: "",
-    youtube: "",
-    tiktok: ""
-  },
-  googleDriveFolderUrl: "",
-  businessVideoUrl: ""
+  social: { facebook: "", instagram: "", youtube: "", tiktok: "" },
+  googleDriveFolderUrl: ""
 };
